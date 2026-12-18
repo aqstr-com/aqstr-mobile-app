@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">aqstr</string>
+
+    <string name="offline_title">Can\'t reach AQSTR</string>
+    <string name="offline_message">Check your connection and try again.</string>
+    <string name="retry">Try again</string>
+    <string name="webview_outdated">Update Android System WebView to sign in with this app.</string>
+    <string name="no_wallet">No Lightning wallet found. Install one (Phoenix, Wallet of Satoshi, Zeus…) or copy the invoice.</string>
+    <string name="no_signer_app">No Nostr signer app found. Install Amber or use a bunker URL.</string>
+    <string name="no_app">No app found to open this link.</string>
+
+    <string name="choose_title">Choose your signer app</string>
+    <string name="choose_external">Use %1$s</string>
+    <string name="need_signer_title">Install a signer app</string>
+    <string name="need_signer_message">AQSTR never asks for your private key. Install a Nostr signer app such as Amber, then come back and sign in. You can also log in with Nostr Connect (bunker).</string>
+    <string name="get_amber">Get Amber</string>
+
+    <string name="settings_title">Signer: %1$s\n%2$s</string>
+    <string name="settings_switch">Switch signer app</string>
+    <string name="settings_remove">Disconnect signer app</string>
+    <string name="remove_title">Disconnect signer app?</string>
+    <string name="remove_message">AQSTR will forget which signer app to use. Your key stays in your signer app.</string>
+    <string name="removed">Signer app disconnected</string>
+
+    <string name="push_channel_name">New tasks</string>
+    <string name="push_channel_description">When there is a new paid task you can complete</string>
+</resources>

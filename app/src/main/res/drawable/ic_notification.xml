@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Monochrome status-bar icon, from public/logo-mark-mono.svg -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <group
+        android:pivotX="290"
+        android:pivotY="244"
+        android:scaleX="0.88"
+        android:scaleY="0.88"
+        android:translateX="-34"
+        android:translateY="12">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="10"
+            android:strokeLineJoin="round"
+            android:pathData="M262,72 L112,292 H214 L186,440 L348,206 H244 Z" />
+        <path
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="30"
+            android:strokeLineCap="round"
+            android:pathData="M339.2,94.8 A92,92 0,0 1,386.0 195.1" />
+        <path
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="30"
+            android:strokeLineCap="round"
+            android:pathData="M376.5,47.1 A152,152 0,0 1,446.5 197.2" />
+    </group>
+</vector>
