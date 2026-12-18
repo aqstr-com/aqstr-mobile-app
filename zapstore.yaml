@@ -6,5 +6,12 @@ repository: https://github.com/aqstr-com/aqstr-mobile-app
 homepage: https://aqstr.com
 assets:
   - builds/aqstr-v.*\.apk
-tags: nostr earn bitcoin lightning social tasks rewards
+tags:
+  - nostr
+  - earn
+  - bitcoin
+  - lightning
+  - social
+  - tasks
+  - rewards
 license: MIT
