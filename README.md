@@ -96,13 +96,6 @@ download the file again.
 - Either way, `url`/`taskId` go through the same allowlist as deep links and load `/task/<id>`.
 - Devices without Google Play services (e.g. GrapheneOS, some Zapstore users) don't receive FCM.
 
-## Known gaps
-
-- The Amber / NIP-55 path follows the spec but hasn't been tested against a real signer app yet.
-  Test on a device with Amber installed before release.
-- The icons in `app/src/main/res/` are cut from the web app's `public/android-chrome-512x512.png` (brand red
-  `#FF5555`). Regenerate them when the logo changes.
-
 ## Not carried over from 1.0.x
 
 - **Expo OTA updates**: no longer needed, since the UI ships with the site.
